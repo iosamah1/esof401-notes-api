@@ -26,7 +26,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run automated tests
-        run: pytest
+        run: python -m pytest
 
       - name: Log in to GitHub Container Registry
         if: github.event_name == 'push'
